@@ -189,4 +189,6 @@ def vague(numero):
 
 
 creer_defense("radar", nom="Radar", prix=70, degats=10, portee=150, cadence=2, couleur="blanc", forme="tourelle")
+creer_amelioration("radar", "A", nom="Radar rapide", prix=50, cadence=1)
+creer_amelioration("radar", "B", nom="Radar longue portee", prix=45, portee=40)
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
